@@ -1,4 +1,4 @@
-# BetterReads - Goodreads Extension
+# BetterReads - Chrome Extension for Goodreads
 
 **BetterReads** is a Chrome extension that helps you find your next 5-star read by filtering out clutter on Goodreads. It hides books that don't meet your quality standards, such as those with too few ratings or a low average score, and displays a "Weighted Rating" to help you identify truly highly-rated books.
 
