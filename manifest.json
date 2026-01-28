@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "BetterReads",
+  "version": "1.0",
+  "description": "Hides books under 10k ratings or <4 stars",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.goodreads.com/*"
+      ],
+      "js": [
+        "scripts/filter.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html"
+  }
+}
